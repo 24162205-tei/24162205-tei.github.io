@@ -1,0 +1,265 @@
+@charset "utf-8";
+
+header {
+    font-family: "Shippori Mincho", serif;
+    background-color: #f7f4ef;
+    color: #036;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    line-height: 1.35;
+}
+
+body {
+    font-family: "Zen Kaku Gothic New", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #f7f4ef;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 180%;
+    color: #f7f4ef;
+    text-shadow: 5px 5px 10px #f7f4ef;
+}
+
+article {
+    position: relative;
+    clear: both;
+    width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.catch {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #f7f4ef;
+}
+
+h2 {
+    font-size: 140%;
+    color: #036;
+    font-family: "Zen Kaku Gothic New", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    border-bottom: 2px dotted #b8956a;
+    padding-top: 10px;
+    padding-left: 15px;
+    margin-bottom: 1%;
+    line-height: 50px;
+}
+
+h3 {
+    font-size: 110%;
+    color: #036;
+    font-family: "Zen Kaku Gothic New", sans-serif;
+    padding-bottom: 0%;
+    margin-bottom: 2%;
+    border-bottom: 1.5px dotted #036;
+}
+
+footer {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    padding: 10px;
+    background-color: #036;
+    color: #f7f4ef;
+}
+
+p {
+    font-size: 100%;
+    color: #333;
+    padding-left: 10px;
+    margin-top: 0%;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+ul time {
+    border-radius: 10px;
+    background-color: #036;
+    font-size: 90%;
+    color: #f7f4ef;
+    padding-left: 5px;
+    padding-right: 5px;
+
+}
+
+.center {
+    text-align: center;
+}
+
+.navy {
+    color: #036
+}
+
+.gold {
+    color: #b8956a;
+}
+
+.gazou {
+    font-size: 80%;
+    color: #b8956a;
+    text-shadow: 5px 5px 10px #b8956a;
+}
+
+nav ul {
+    font-weight: bold;
+    text-align: right;
+    padding-top: 25px;
+    padding-bottom: 5px;
+    margin: 0;
+}
+
+nav ul a {
+    text-decoration: underline;
+    color: #036
+}
+
+nav ul a:visited {
+    color: purple;
+}
+
+nav ul a:hover {
+    color: #ffcc00;
+}
+
+nav li {
+    display: inline;
+    padding-left: 10px;
+    padding-right: 12px;
+    border-right: 1.5px solid #b8956a;
+}
+
+header img {
+    float: left;
+}
+
+.header-in {
+    width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sub-h1 {
+    background: linear-gradient(to left, #b8956a, #036);
+    padding-left: 10px;
+}
+
+.point-list {
+    list-style-image: url(../image/psy.jpg);
+    font-weight: 500;
+    margin-left: 30px;
+}
+
+.point-list a {
+    display: block;
+    padding: 5px;
+    background-color: #f7f4ef;
+    text-decoration: underline;
+    color: #333;
+    border-radius: 5px;
+}
+
+.point-img {
+    box-shadow: 0px 0px 10px 3px #aaaaaa;
+    border-radius: 10px;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.kiso-img {
+    float: left;
+    margin-bottom: 10px;
+}
+
+.sentou {
+    clear: both;
+    text-align: right;
+}
+
+table {
+    border: 1px solid #333;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #E6E6FA;
+    border: 1px solid #333;
+    padding: 10px;
+    width: 20%;
+}
+
+td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+
+/* 899px以下の場合 */
+@media(max-width:899px) {
+    header img {
+        float: none;
+    }
+
+    nav ul {
+        text-align: left;
+        padding: 0;
+        margin-left: 10px;
+    }
+
+    article {
+        width: auto;
+    }
+
+    article img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* 600px以下の場合 */
+@media (max-width: 600px) {
+    nav li {
+        font-size: 75%;
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+    th,td {
+    display: block;
+    width: auto;
+}
+}
+
+
+.dummy {
+    margin: 0;
+}
+
+ol li {
+    display: inline;
+    margin-right: 5px;
+    font-size: 100%;
+}
+
+ol {
+    padding-left: 0;
+}
+
+
